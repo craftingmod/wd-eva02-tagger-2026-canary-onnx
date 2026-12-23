@@ -1,0 +1,17 @@
+[project]
+name = "wd-eva02-tagger-2026-canary"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "craftingmod", email = "alyac1234@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+wd-eva02-tagger-2026-canary = "wd_eva02_tagger_2026_canary:main"
+
+[build-system]
+requires = ["uv_build>=0.12.19,<0.13.0"]
+build-backend = "uv_build"
