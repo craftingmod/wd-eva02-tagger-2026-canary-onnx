@@ -1,5 +1,7 @@
 ## ONNX Export (`batch=1`, FP32 I/O + raw `embedding`)
 
+[English](./ONNX.md) | [한국어](./ONNX.KO.md)
+
 Exports the `eva02_large_patch14_448` model using standard attention ops (`fused_attn=False`) to generate three ONNX bundles (`FP32` / `FP16` / `W8A32`) that output both **classification logits (`output`)** and the **raw penultimate vector before the classification head (`embedding`)**, along with `dist/manifest.json` (including SHA-256 checksums).
 
 ### I/O Specification (common to all 3 bundles)

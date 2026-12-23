@@ -1,5 +1,7 @@
 ## ONNX Export (`batch=1`, FP32 I/O + raw `embedding`)
 
+[English](./ONNX.md) | [한국어](./ONNX.KO.md)
+
 `eva02_large_patch14_448` 모델을 `fused_attn=False` 표준 Attention op으로 내보내 **분류 로짓(`output`)**과 **분류 헤드 직전 raw 벡터(`embedding`)**를 함께 출력하는 3종 ONNX 번들(`FP32` / `FP16` / `W8A32`)과 `dist/manifest.json`(SHA-256 포함)을 생성합니다.
 
 ### 입출력 규격 (3종 공통)
