@@ -11,6 +11,8 @@ ONNX exports of `eva02_large_patch14_448` (`batch=1`, FP32 I/O) providing both c
 
 ## Model Files
 
+Model can be download on [HuggingFace](https://huggingface.co/craftingmod/wd-eva02-tagger-2026-canary-onnx-fp16). (without dist folder)
+
 | File | Precision / Format | Recommended Backend | Notes |
 | :--- | :--- | :--- | :--- |
 | `dist/wd_fp16_b1.onnx` | Internal FP16 / FP32 I/O | CUDA, WebGPU / Vulkan | Primary GPU build, single file (`external_data=False`) |
