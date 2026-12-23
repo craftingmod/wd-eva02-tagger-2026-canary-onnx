@@ -1,16 +1,31 @@
 [project]
 name = "wd-eva02-tagger-2026-canary"
 version = "0.1.0"
-description = "Add your description here"
+description = "WD EVA02 Tagger 2026 Canary ONNX export (FP32, FP16 w/ FP32 I/O, Zen3 CPU INT8)"
 readme = "README.md"
 authors = [
     { name = "craftingmod", email = "alyac1234@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "numpy>=2.0",
+    "onnx>=1.18,<2",
+    "onnx-ir>=1.2.0",
+    "onnxruntime>=1.22,<2",
+    "pillow>=10.0",
+    "safetensors>=0.4",
+    "timm>=1.0.19,<2",
+    "torch>=2.5",
+]
+
+[project.optional-dependencies]
+gpu = [
+    "onnxruntime-gpu>=1.20",
+]
 
 [project.scripts]
 wd-eva02-tagger-2026-canary = "wd_eva02_tagger_2026_canary:main"
+wd-export-onnx = "wd_eva02_tagger_2026_canary.export_onnx:main"
 
 [build-system]
 requires = ["uv_build>=0.12.19,<0.13.0"]
